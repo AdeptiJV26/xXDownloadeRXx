@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "category": "MP4",
+  "code": "Best compatible (H.264 + AAC)",
+  "presets": {
+    "MP3": [
+      "Best quality (VBR)",
+      "320 kbps",
+      "192 kbps",
+      "128 kbps",
+      "Best + cover art & tags"
+    ],
+    "MP4": [
+      "Best compatible (H.264 + AAC)",
+      "Best resolution (up to 8K)",
+      "1080p",
+      "720p",
+      "480p",
+      "360p"
+    ],
+    "MKV": [
+      "Best quality",
+      "1080p"
+    ]
+  },
+  "sites": [
+    {
+      "name": "Facebook",
+      "host": "(?:^|\\.)(?:facebook\\.com|fb\\.watch|fb\\.com|fb\\.gg)$"
+    },
+    {
+      "name": "Bilibili",
+      "host": "(?:^|\\.)(?:bilibili\\.com|bilibili\\.cn|b23\\.tv|bili2233\\.cn)$"
+    },
+    {
+      "name": "Bilibili (bilibili.tv)",
+      "host": "(?:^|\\.)bilibili\\.tv$"
+    },
+    {
+      "name": "LokLok",
+      "host": "(?:^|\\.)loklok\\.(?:com|tv|app|cc)$"
+    },
+    {
+      "name": "Instagram",
+      "host": "(?:^|\\.)(?:instagram\\.com|instagr\\.am)$"
+    },
+    {
+      "name": "TikTok",
+      "host": "(?:^|\\.)(?:tiktok\\.com|vm\\.tiktok\\.com)$"
+    },
+    {
+      "name": "X / Twitter",
+      "host": "(?:^|\\.)(?:twitter\\.com|x\\.com|t\\.co)$"
+    },
+    {
+      "name": "Reddit",
+      "host": "(?:^|\\.)(?:reddit\\.com|redd\\.it|v\\.redd\\.it)$"
+    },
+    {
+      "name": "Vimeo",
+      "host": "(?:^|\\.)vimeo\\.com$"
+    },
+    {
+      "name": "Dailymotion",
+      "host": "(?:^|\\.)(?:dailymotion\\.com|dai\\.ly)$"
+    },
+    {
+      "name": "Twitch",
+      "host": "(?:^|\\.)twitch\\.tv$"
+    },
+    {
+      "name": "SoundCloud",
+      "host": "(?:^|\\.)soundcloud\\.com$"
+    },
+    {
+      "name": "Niconico",
+      "host": "(?:^|\\.)(?:nicovideo\\.jp|nico\\.ms)$"
+    },
+    {
+      "name": "VK",
+      "host": "(?:^|\\.)(?:vk\\.com|vk\\.ru|vkvideo\\.ru)$"
+    },
+    {
+      "name": "HIDIVE",
+      "host": "(?:^|\\.)hidive\\.com$"
+    },
+    {
+      "name": "Animation Digital Network",
+      "host": "(?:^|\\.)animationdigitalnetwork\\.(?:com|fr|de)$"
+    },
+    {
+      "name": "ABEMA",
+      "host": "(?:^|\\.)(?:abema\\.tv|abema\\.app)$"
+    },
+    {
+      "name": "TVer",
+      "host": "(?:^|\\.)tver\\.jp$"
+    },
+    {
+      "name": "Tubi",
+      "host": "(?:^|\\.)tubitv\\.com$"
+    },
+    {
+      "name": "Pluto TV",
+      "host": "(?:^|\\.)pluto\\.tv$"
+    },
+    {
+      "name": "Internet Archive",
+      "host": "(?:^|\\.)archive\\.org$"
+    }
+  ],
+  "stream": "\\.(?:m3u8|mpd)(?:[?#]|$)"
+}

@@ -1,0 +1,39 @@
+[Wed 12/23/2026 13:55:40.49] ---------- installer started ----------
+[Wed 12/23/2026 13:55:42.55] progress window started
+[2026-12-23 13:55:44] helper: Free space on C:\ : 302.9 GB (about 1.5 GB needed)
+[Wed 12/23/2026 13:55:46.60] step 1 vc runtime
+[Wed 12/23/2026 13:55:46.63] step 2 python
+[Wed 12/23/2026 13:55:46.86] fetch python
+[2026-12-23 13:55:47] helper: Downloading Python (private copy) (attempt 1 of 3)
+[2026-12-23 13:55:52] helper: Signature valid: Python Software Foundation
+[Wed 12/23/2026 13:56:11.13] python repair exit code 0
+[Wed 12/23/2026 13:56:36.79] python uninstall exit code 0
+[Wed 12/23/2026 13:56:36.79] running python installer
+[Wed 12/23/2026 13:56:43.04] python installer exit code 0
+[Wed 12/23/2026 13:56:43.22] step 3 yt-dlp
+[Wed 12/23/2026 13:56:43.24] fetch yt-dlp
+[2026-12-23 13:56:43] helper: Source 1 of 1
+[2026-12-23 13:56:43] helper: Downloading (attempt 1 of 3): https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe
+[2026-12-23 13:56:48] helper: SHA-256 verified (GitHub release digest).
+[Wed 12/23/2026 13:56:50.23] step 4 ffmpeg
+[Wed 12/23/2026 13:56:50.26] fetch ffmpeg
+[2026-12-23 13:56:50] helper: Source 1 of 3 - autobuild-2026-11-07-23-13 (N-128606-gcaa98b4938)
+[2026-12-23 13:56:50] helper: Downloading (attempt 1 of 3): https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-07-23-13/ffmpeg-N-128606-gcaa98b4938-win64-gpl.zip
+[2026-12-23 13:56:51] helper: Download error: Exception calling "GetResponse" with "0" argument(s): "The remote server returned an error: (404) Not Found."
+[2026-12-23 13:56:51] helper: Download failed.
+[2026-12-23 13:56:54] helper: Downloading (attempt 2 of 3): https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-07-23-13/ffmpeg-N-128606-gcaa98b4938-win64-gpl.zip
+[2026-12-23 13:56:54] helper: Download error: Exception calling "GetResponse" with "0" argument(s): "The remote server returned an error: (404) Not Found."
+[2026-12-23 13:56:54] helper: Download failed.
+[2026-12-23 13:56:57] helper: Downloading (attempt 3 of 3): https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-07-23-13/ffmpeg-N-128606-gcaa98b4938-win64-gpl.zip
+[2026-12-23 13:56:57] helper: Download error: Exception calling "GetResponse" with "0" argument(s): "The remote server returned an error: (404) Not Found."
+[2026-12-23 13:56:57] helper: Download failed.
+[2026-12-23 13:57:00] helper: Source 2 of 3 - latest build (used only if the pinned build was removed upstream)
+[2026-12-23 13:57:00] helper: Downloading (attempt 1 of 3): https://github.com/yt-dlp/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip
+[2026-12-23 13:57:45] helper: SHA-256 verified (GitHub release digest).
+[Wed 12/23/2026 13:57:48.82] step 5 deno
+[Wed 12/23/2026 13:57:48.85] fetch deno
+[2026-12-23 13:57:49] helper: Source 1 of 1 - 2.9.8
+[2026-12-23 13:57:49] helper: Downloading (attempt 1 of 3): https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip
+[2026-12-23 13:57:58] helper: SHA-256 verified (GitHub release digest).
+[Wed 12/23/2026 13:57:59.72] step 6 verify
+[Wed 12/23/2026 13:58:02.42] INSTALL COMPLETE

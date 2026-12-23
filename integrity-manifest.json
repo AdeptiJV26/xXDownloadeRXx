@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "app_version": "17.1",
+  "source_url": "",
+  "files": [
+    {
+      "path": "Browser-Integration/Remove-Browser-Integration.bat",
+      "sha256": "36e92abe17e08e1ab02dca5e6ce1fcdc6e6747cee1a575fe2f0590edb773b302",
+      "size": 99
+    },
+    {
+      "path": "Browser-Integration/Setup-Browser-Extension.bat",
+      "sha256": "351b8bf09df529c2b70498af35ac2e7d17ad03edab27a0bd66a3670fd3d98c3f",
+      "size": 615
+    },
+    {
+      "path": "Browser-Integration/bridge.py",
+      "sha256": "c83f26d18fbd84cfe7bfd60bed427808fc460c0fbfab58ff6438aae556ab8eea",
+      "size": 9885
+    },
+    {
+      "path": "Browser-Integration/host.bat",
+      "sha256": "8c98232398f4408d08929e40aaa099ee619d5c6f2a739206eaa1fe8366273ee3",
+      "size": 60
+    },
+    {
+      "path": "Browser-Integration/register.ps1",
+      "sha256": "f84c520539b74834a3fee92132f4f7bca83606de1e7f33877c0d2c502f90e4f6",
+      "size": 2076
+    },
+    {
+      "path": "Chrome-Extension/background.js",
+      "sha256": "45dbd23b65892cb127d33d4845c4ba77ab87029992a70f043597d434eb5d1476",
+      "size": 8068
+    },
+    {
+      "path": "Chrome-Extension/common.js",
+      "sha256": "3cd8742d319fa6c038c2e04e00cf4e2652987a20f2f1acc567582fdadf18a3b0",
+      "size": 8076
+    },
+    {
+      "path": "Chrome-Extension/content.js",
+      "sha256": "113977f9441bd3846263b6aea70a5663e6f5ea9afa5f14e2cc6875458a7fd43b",
+      "size": 3252
+    },
+    {
+      "path": "Chrome-Extension/icons/128.png",
+      "sha256": "3dc52b338fbeec0d6d9c496ef54ecebf9415091b22fc14eccb4da8e1a3ea7f67",
+      "size": 32749
+    },
+    {
+      "path": "Chrome-Extension/icons/16.png",
+      "sha256": "a840263dfe3a40afc034dfd9e6e7de6b82f1744bca9cebe9d29d88c129108e33",
+      "size": 942
+    },
+    {
+      "path": "Chrome-Extension/icons/32.png",
+      "sha256": "4abba83bf801e81d7f668cd4cd54dcf7547f13bf77ac968ee755f47db2983608",
+      "size": 3051
+    },
+    {
+      "path": "Chrome-Extension/icons/48.png",
+      "sha256": "7fa39e2134bbd84c132e4680f637f24cb1953fcff4afede1b3281262164116b9",
+      "size": 6594
+    },
+    {
+      "path": "Chrome-Extension/manifest.json",
+      "sha256": "ac45cf5c326501f5695c73772a4db7b1793fdb16ef2037b04f682167bd4d1b03",
+      "size": 1395
+    },
+    {
+      "path": "Chrome-Extension/popup.css",
+      "sha256": "8551438d46f7ac11b999d7f6a4b4f59472f669812e00a8096df89690527c9a13",
+      "size": 3563
+    },
+    {
+      "path": "Chrome-Extension/popup.html",
+      "sha256": "1430f64d4f11fedcac179c0191e2403556434c0bd7e725221f8857cdf1ff87d7",
+      "size": 1356
+    },
+    {
+      "path": "Chrome-Extension/popup.js",
+      "sha256": "e0c64f6b1c7b69e602f84cabec30e8a8e12f2692f138880f922b12803fbf4e06",
+      "size": 14153
+    },
+    {
+      "path": "INSTALL.bat",
+      "sha256": "f19918efbf078c28d7584277380bac2e2efdd2414f6366cd0c00ceb6c3fbc15d",
+      "size": 32735
+    },
+    {
+      "path": "PLUS-ULTRA-RESTORE.bat",
+      "sha256": "76f134068d76f87f4287f9e5c7e2bacd0bed2dcadc30b81a2da595d2ae89c23d",
+      "size": 246
+    },
+    {
+      "path": "Pin-Components.bat",
+      "sha256": "31b584f3e79ce227e934428f7a9c0348fac03df6b6abd51dedc75010029379a6",
+      "size": 383
+    },
+    {
+      "path": "README.txt",
+      "sha256": "308a4bad8098c7b0691effb3dcbedff535942a2c62646b39f3da3861a8c390de",
+      "size": 44437
+    },
+    {
+      "path": "START.bat",
+      "sha256": "5cea4894f27bb1e2a4ee92111f9979d9a94ba184bb8472050d45b559bd59e24e",
+      "size": 1023
+    },
+    {
+      "path": "Update Logs.txt",
+      "sha256": "c52fba1d113b6d977ea0743f26556c056419801e9b1cc21ded6b6432cf058da1",
+      "size": 1916
+    },
+    {
+      "path": "Verify-Installer.bat",
+      "sha256": "4233be65086254686ceac34615845fe2ac3f4dd47701a402f428821b0a1daa76",
+      "size": 540
+    },
+    {
+      "path": "app.py",
+      "sha256": "7d69fe59cd0c3cb2c2f33cd690d98d574aed524fde3a152ffbbe425f0fa8a25e",
+      "size": 1158
+    },
+    {
+      "path": "appupdate.py",
+      "sha256": "58f268fb1067c16ffd896a3fd4d7bce68739e7c91b511aa02fb44c49d606e3d3",
+      "size": 20377
+    },
+    {
+      "path": "assets/arc-reactor.ico",
+      "sha256": "de00581e35670cbb0b3c86cd45f77a9ecffe5506f411ab6b1463877974a5c2bf",
+      "size": 149557
+    },
+    {
+      "path": "assets/arc-reactor.png",
+      "sha256": "cba31ef7039c1df78306a345427ee9f3e7da925aa1c20fbac07650f89da4d1c3",
+      "size": 87047
+    },
+    {
+      "path": "components.json",
+      "sha256": "3b015ab43bd41efb4a51369b260dfea6d0975e5f282e4ab8db9372e80f7bd018",
+      "size": 3250
+    },
+    {
+      "path": "dlp/__init__.py",
+      "sha256": "2d1240445f4c8a127fdfafeaf34365b891754b40133064c54c71964621975ff9",
+      "size": 39
+    },
+    {
+      "path": "dlp/archive.py",
+      "sha256": "4f770ca02d45a997da2554476c4dfe231e19610e2b39300ad43204cfd27187f1",
+      "size": 2078
+    },
+    {
+      "path": "dlp/args.py",
+      "sha256": "7bebc889ced8cf215f1ceb908a66315f0323c79f453e57e412d08dd733d3b041",
+      "size": 9984
+    },
+    {
+      "path": "dlp/bridgefilter.py",
+      "sha256": "80cd1170b7dede5a43ce1f001728881c5ab594f8c768c9da3481e75ce1fe657a",
+      "size": 1165
+    },
+    {
+      "path": "dlp/constants.py",
+      "sha256": "f9c048080f8336b01d75816bbd97866a5258383ad77a60648559e1521b385892",
+      "size": 10300
+    },
+    {
+      "path": "dlp/dashdata.py",
+      "sha256": "849b9178ae7c3461f20477ebf2a3ce35423c2662e9c1b18b40d815e5eb7b1a48",
+      "size": 17059
+    },
+    {
+      "path": "dlp/diagnostics.py",
+      "sha256": "6a2d6b49444a78153c6568b108488898ee666fa20ad81f6396c1bb80dc5d9797",
+      "size": 5378
+    },
+    {
+      "path": "dlp/disk.py",
+      "sha256": "3e3c7e683d7d14e6a4b3c409374562228ed487b9b17fb7fd4fed5c095219f269",
+      "size": 1843
+    },
+    {
+      "path": "dlp/errorreport.py",
+      "sha256": "b92628e6ce6f787ad23c0416f64fd35c1ea479b446e37ac74ef530399a29f2f1",
+      "size": 8216
+    },
+    {
+      "path": "dlp/folders.py",
+      "sha256": "5f4c91f8237587e9aaa5b7880a0606f676e9925748b52e84f558aa9acd563d72",
+      "size": 2296
+    },
+    {
+      "path": "dlp/formats.py",
+      "sha256": "027ab8727d2c25974c2c79f8598981151f605f0fc318b0831b612a0df3dea009",
+      "size": 6720
+    },
+    {
+      "path": "dlp/job.py",
+      "sha256": "5ab0dd68dcbe86514e88423bf246950264fefd949d31893d21e973fd654134a7",
+      "size": 36988
+    },
+    {
+      "path": "dlp/log.py",
+      "sha256": "aebfec17e6eed77ba4d7a49c7c2223367045be50624c120277e9123f1fbac775",
+      "size": 4041
+    },
+    {
+      "path": "dlp/main.py",
+      "sha256": "bab2f486894b994d223b37c717bdacac803d27619cc8e5249b1bee54c4206d43",
+      "size": 1709
+    },
+    {
+      "path": "dlp/optional.py",
+      "sha256": "97d08017ce46e0ef5463cac66b59ab728fab8731385c3208acc5fbab2df5200c",
+      "size": 837
+    },
+    {
+      "path": "dlp/probe.py",
+      "sha256": "00b641dce92f67a266f325e485f9e2c5feb057d2676da518edd95e6adc61717c",
+      "size": 7193
+    },
+    {
+      "path": "dlp/process.py",
+      "sha256": "8ff218c0d70bd9463952209a0e0c352abb8adb0a19d1a76b179bc3d795fae7d9",
+      "size": 3379
+    },
+    {
+      "path": "dlp/settings.py",
+      "sha256": "33255954352eea8c9dd73a1ef8ee13bf5b62a2b27ecc88b8451064643d43dea5",
+      "size": 8650
+    },
+    {
+      "path": "dlp/sites.py",
+      "sha256": "07510464f765c535c621995422af3aea54dd8ace47beef101a9bae5995bdb14d",
+      "size": 14876
+    },
+    {
+      "path": "dlp/tiptext.py",
+      "sha256": "7195438b40a318ff522462cb5ecef691f3d8f117362e6e4a85a544b3ec6ff6c7",
+      "size": 1871
+    },
+    {
+      "path": "dlp/ui/__init__.py",
+      "sha256": "74e3b4d63df90cc5c9520de21520d670762a6d0ec976eeaf0ae5395e35c5f115",
+      "size": 38
+    },
+    {
+      "path": "dlp/ui/banner.py",
+      "sha256": "7998b668fe9a7be1a2f5ca9ee57ca013432501664bb333ed938701bdc4291d6d",
+      "size": 17526
+    },
+    {
+      "path": "dlp/ui/charts.py",
+      "sha256": "1537fdf893357fb4834a651b3406e2226abc21d346a1b146e3388114af1389dd",
+      "size": 22752
+    },
+    {
+      "path": "dlp/ui/dashboard.py",
+      "sha256": "2f1b2829dba69a9aeb14b0d7892bb0f0f74dee36f61332a967861b143ef92f69",
+      "size": 28784
+    },
+    {
+      "path": "dlp/ui/dialogs/__init__.py",
+      "sha256": "65e2bfc81a4d14112b0e1fa64b62dbdd107356f0c9f010b72213a1c2e8a991ba",
+      "size": 22
+    },
+    {
+      "path": "dlp/ui/dialogs/appearance.py",
+      "sha256": "6722201822bf391f003622b1968f9a2fff0df0105f09a63efa6005d2fbc636b1",
+      "size": 16808
+    },
+    {
+      "path": "dlp/ui/dialogs/bandwidth.py",
+      "sha256": "7c49908adaae2fae8df229c64a4001e59a3244e0f93b66ea8f51bdee2df81ec8",
+      "size": 16152
+    },
+    {
+      "path": "dlp/ui/dialogs/diagnostics.py",
+      "sha256": "6e3cfa6fcaec2f1e6d4280ddd4ae64804a4bd00b91f5be33043afec745cab1b3",
+      "size": 7011
+    },
+    {
+      "path": "dlp/ui/dialogs/manage.py",
+      "sha256": "9c452b05e823d9829795f5463df3f9ed69c9631e2c983474273a7b1a9b097853",
+      "size": 10453
+    },
+    {
+      "path": "dlp/ui/dialogs/preview.py",
+      "sha256": "c9e5cdde8042c9828b6f5b6b3e3be6b59b1f8fbe7c2bf288b80991b88f5c2b09",
+      "size": 12153
+    },
+    {
+      "path": "dlp/ui/dialogs/resume.py",
+      "sha256": "3735b0189d2c98713250eeb37fda8ac350b510dfba69381631202af8ee420603",
+      "size": 2117
+    },
+    {
+      "path": "dlp/ui/dialogs/sites.py",
+      "sha256": "9dc47fdf54bf4bca6af9b63179bd879ba471b78169f550ed8b2d6e92db9e9489",
+      "size": 2485
+    },
+    {
+      "path": "dlp/ui/dialogs/ultra.py",
+      "sha256": "db19d2e0546784ff2afc83614b701cb7c4a7260bfae6d567c00f133eca8c2372",
+      "size": 16229
+    },
+    {
+      "path": "dlp/ui/glow.py",
+      "sha256": "f17b6e6d15a26691434dc75e195552d64c4819f1e10ee9356f8009f4674f3046",
+      "size": 2797
+    },
+    {
+      "path": "dlp/ui/icon.py",
+      "sha256": "4af98409c30b87c3d5cd3e0dafb3b029750abbfb0ca86e737af09b4ceaa6b666",
+      "size": 661
+    },
+    {
+      "path": "dlp/ui/theme.py",
+      "sha256": "4f72dd73ee8f9c79bab3a818b298c2d99de24cbb5b2598e6fef1f9e6258895d6",
+      "size": 17462
+    },
+    {
+      "path": "dlp/ui/widgets.py",
+      "sha256": "e80a79ad57fe40f212c9af0382a42ea0a905591e19a498caf66b5f0c9a50eb49",
+      "size": 11622
+    },
+    {
+      "path": "dlp/ui/window/__init__.py",
+      "sha256": "c6f34ff538bb570c3957b147d480fb9238bdf38ade70bdd2a6667185328e7278",
+      "size": 49
+    },
+    {
+      "path": "dlp/ui/window/actions.py",
+      "sha256": "375ba751446060b4dc1b54b36dd550d3904d2984c59b734f49d43501bb21b1a6",
+      "size": 4838
+    },
+    {
+      "path": "dlp/ui/window/archive.py",
+      "sha256": "72b5bcfd2ecd474184736c21046958933994fe4a61155947c0424e9de8ce8ec4",
+      "size": 2325
+    },
+    {
+      "path": "dlp/ui/window/bridge.py",
+      "sha256": "1a6aff22dce65eca1c6d77847072438afafea47b71a9ab3abe1b9d2c2598f79e",
+      "size": 10991
+    },
+    {
+      "path": "dlp/ui/window/codes.py",
+      "sha256": "70dc3d894315a1c2861897fbb63a9d70e64a495c5a6fc66d3e873956347abecf",
+      "size": 4701
+    },
+    {
+      "path": "dlp/ui/window/columns.py",
+      "sha256": "b1e8af8cb9a98942aa2b57802f10e1224e1d013b6aabb73709d053a3e2ed2380",
+      "size": 5634
+    },
+    {
+      "path": "dlp/ui/window/detail.py",
+      "sha256": "ae6986f8de0b382f5d0dc09707d5d0edb6bb354ed87c200a28a59b507c008179",
+      "size": 5110
+    },
+    {
+      "path": "dlp/ui/window/errlog.py",
+      "sha256": "ff6f0b6343c50facd8555ed686d6c9eaef4f05de6d2de9d7c2f78765da79a77b",
+      "size": 10204
+    },
+    {
+      "path": "dlp/ui/window/focus.py",
+      "sha256": "f469904f8cd3ee60c05337ed4778e2abd8fbe7d9f879eef992445426624c0c9e",
+      "size": 7032
+    },
+    {
+      "path": "dlp/ui/window/layout.py",
+      "sha256": "abf5d4b628867a42adccccec51e3a1336824dc9675126cc1b3f091f8ac135749",
+      "size": 28745
+    },
+    {
+      "path": "dlp/ui/window/main_window.py",
+      "sha256": "4793a2ca0b7af21282e4d0d255a6d6ce0b4d3c4a8cdba0d085d97652d309f986",
+      "size": 18112
+    },
+    {
+      "path": "dlp/ui/window/outdir.py",
+      "sha256": "edaba04d94a785f865fbfd8d1cec7c798a2cdcbbe9f5186b4a359b2c30a7b2e9",
+      "size": 3619
+    },
+    {
+      "path": "dlp/ui/window/queue.py",
+      "sha256": "4c30065fc24d42ad2aa1044b49aa9d2360041f1e67db3d0c01ab62506ea2febc",
+      "size": 11262
+    },
+    {
+      "path": "dlp/ui/window/table.py",
+      "sha256": "19ea65b56c16bc3c0274b8aacebe8e222cb42cec6a6032553fa512b37478a853",
+      "size": 11479
+    },
+    {
+      "path": "dlp/ui/window/tabs.py",
+      "sha256": "c251f73ef65c5e254770bd71d5d227f58ccbc11f0a712f2a56c5230a4fba6426",
+      "size": 3300
+    },
+    {
+      "path": "dlp/ui/window/tips.py",
+      "sha256": "22b5e6f354fe1b94594f2c1daf06cc87f354300ce3ed3e1bd2060a24fecdd4a5",
+      "size": 7347
+    },
+    {
+      "path": "dlp/ui/window/tools.py",
+      "sha256": "44ac2a73e538ca8a01bd1b29517c81f79d5bf87824322ae492ce42f4a2c11b80",
+      "size": 3277
+    },
+    {
+      "path": "dlp/ui/window/ultra.py",
+      "sha256": "b88f81eec1ad2d9dae64ae79e6bd474f75816b31d86fa39b8bc0664f697c7ef4",
+      "size": 6874
+    },
+    {
+      "path": "dlp/ui/window/updates.py",
+      "sha256": "ae40de22c4e7a32bd051b6847fdcecc2b74b16813ced0987d0d9b9a4493878f1",
+      "size": 11834
+    },
+    {
+      "path": "dlp/usage.py",
+      "sha256": "9746b067c49649df1b8fd5ac05786dfbb098adc897e89e150e0fd163c3da11ca",
+      "size": 15135
+    },
+    {
+      "path": "dlp/util.py",
+      "sha256": "433116ce06519ac9f3b9d9f69d204a963fb40492fe432752562c2caa606d9910",
+      "size": 3347
+    },
+    {
+      "path": "install-helpers.ps1",
+      "sha256": "0c60a425c6d5822b1a5519c3b2dd4a5a1e53be646048c70b2d017140253ba3ef",
+      "size": 32958
+    },
+    {
+      "path": "install-ui.ps1",
+      "sha256": "c77b3185c77511ee836cf526c292a054f9e065d43a9b5da6bd3912e8ca2fabd5",
+      "size": 42381
+    },
+    {
+      "path": "plus_ultra.py",
+      "sha256": "590c1ff0dd1fd61ca6e9bc2633b0a425d987a3ca52322642b89a79fac145fa45",
+      "size": 36109
+    },
+    {
+      "path": "urlpolicy.py",
+      "sha256": "df2b5caef24b2a498293086be0c364c4723b6514122ccc8a2e8181842722b36f",
+      "size": 5520
+    },
+    {
+      "path": "verify-installer.ps1",
+      "sha256": "8bf94d9b17821b73a69320fb776f8e6e1d17b0ad09288c88461eabe74bb48c2d",
+      "size": 27078
+    }
+  ]
+}

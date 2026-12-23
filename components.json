@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "about": "Pinned downloads used by INSTALL.bat. Every download must pass a SHA-256 check or it is refused. A source is trusted only when its hash comes from (1) the 'sha256' value written here, or (2) the digest GitHub itself recorded for that exact release file. If neither exists the download is refused - it is never skipped. Run Pin-Components.bat (needs internet) to write 'sha256' values into this file.",
+  "components": {
+    "yt-dlp": {
+      "label": "yt-dlp (latest, updated by the app itself afterwards)",
+      "kind": "exe",
+      "min_kb": 5000,
+      "sources": [
+        {
+          "url": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
+          "repo": "yt-dlp/yt-dlp",
+          "tag": "@latest",
+          "asset": "yt-dlp.exe",
+          "sums": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-256SUMS",
+          "sums_name": "yt-dlp.exe",
+          "sha256": ""
+        }
+      ]
+    },
+    "ffmpeg": {
+      "label": "FFmpeg + FFprobe",
+      "kind": "zip",
+      "names": ["ffmpeg.exe", "ffprobe.exe"],
+      "min_kb": 20000,
+      "sources": [
+        {
+          "version": "autobuild-2026-11-07-23-13 (N-128606-gcaa98b4938)",
+          "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-07-23-13/ffmpeg-N-128606-gcaa98b4938-win64-gpl.zip",
+          "repo": "yt-dlp/FFmpeg-Builds",
+          "tag": "autobuild-2026-11-07-23-13",
+          "asset": "ffmpeg-N-128606-gcaa98b4938-win64-gpl.zip",
+          "sha256": ""
+        },
+        {
+          "version": "latest build (used only if the pinned build was removed upstream)",
+          "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
+          "repo": "yt-dlp/FFmpeg-Builds",
+          "tag": "latest",
+          "asset": "ffmpeg-master-latest-win64-gpl.zip",
+          "sha256": ""
+        },
+        {
+          "version": "latest build (BtbN mirror)",
+          "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
+          "repo": "BtbN/FFmpeg-Builds",
+          "tag": "latest",
+          "asset": "ffmpeg-master-latest-win64-gpl.zip",
+          "sha256": ""
+        }
+      ]
+    },
+    "deno": {
+      "label": "Deno (JavaScript runtime for YouTube challenges)",
+      "kind": "zip",
+      "names": ["deno.exe"],
+      "min_kb": 10000,
+      "sources": [
+        {
+          "version": "2.9.8",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+          "repo": "denoland/deno",
+          "tag": "v2.9.8",
+          "asset": "deno-x86_64-pc-windows-msvc.zip",
+          "sha256": ""
+        }
+      ]
+    },
+    "python": {
+      "label": "Python (private copy)",
+      "kind": "signed",
+      "min_kb": 15000,
+      "version": "3.12.10",
+      "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe",
+      "signer": "Python Software Foundation"
+    },
+    "vcredist": {
+      "label": "Visual C++ runtime",
+      "kind": "signed",
+      "min_kb": 10000,
+      "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "signer": "Microsoft Corporation"
+    }
+  }
+}

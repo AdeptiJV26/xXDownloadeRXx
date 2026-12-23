@@ -1,0 +1,9 @@
+{
+    "name":  "com.windlp.host",
+    "description":  "Windows-DLP helper: passes links from the browser extension to the app",
+    "path":  "C:\\Users\\LBRDC\\Desktop\\Windows-DLP\\Browser-Integration\\host.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://oeleeaiajmphmddfkiekimfgicnapbpe/"
+                        ]
+}

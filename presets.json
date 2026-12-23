@@ -1,0 +1,60 @@
+{
+  "MP3": [
+    {
+      "name": "Best quality (VBR)",
+      "args": "-f ba/b -x --audio-format mp3 --audio-quality 0"
+    },
+    {
+      "name": "320 kbps",
+      "args": "-f ba/b -x --audio-format mp3 --audio-quality 320K"
+    },
+    {
+      "name": "192 kbps",
+      "args": "-f ba/b -x --audio-format mp3 --audio-quality 192K"
+    },
+    {
+      "name": "128 kbps",
+      "args": "-f ba/b -x --audio-format mp3 --audio-quality 128K"
+    },
+    {
+      "name": "Best + cover art & tags",
+      "args": "-f ba/b -x --audio-format mp3 --audio-quality 0 --embed-metadata --embed-thumbnail --convert-thumbnails jpg"
+    }
+  ],
+  "MP4": [
+    {
+      "name": "Best compatible (H.264 + AAC)",
+      "args": "-f bv*+ba/b -S vcodec:h264,res,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    },
+    {
+      "name": "Best resolution (up to 8K)",
+      "args": "-f bv*+ba/b -S res,vcodec:h264,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    },
+    {
+      "name": "1080p",
+      "args": "-f \"bv*[height<=1080]+ba/b[height<=1080]\" -S vcodec:h264,res,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    },
+    {
+      "name": "720p",
+      "args": "-f \"bv*[height<=720]+ba/b[height<=720]\" -S vcodec:h264,res,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    },
+    {
+      "name": "480p",
+      "args": "-f \"bv*[height<=480]+ba/b[height<=480]\" -S vcodec:h264,res,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    },
+    {
+      "name": "360p",
+      "args": "-f \"bv*[height<=360]+ba/b[height<=360]\" -S vcodec:h264,res,acodec:m4a --merge-output-format mp4 --remux-video mp4"
+    }
+  ],
+  "MKV": [
+    {
+      "name": "Best quality",
+      "args": "-f bv*+ba/b --merge-output-format mkv --remux-video mkv"
+    },
+    {
+      "name": "1080p",
+      "args": "-f \"bv*[height<=1080]+ba/b[height<=1080]\" --merge-output-format mkv --remux-video mkv"
+    }
+  ]
+}

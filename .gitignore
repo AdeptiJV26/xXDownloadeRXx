@@ -1,0 +1,10 @@
+﻿bin/
+python/
+__pycache__/
+*.pyc
+app.log
+Update Logs.txt
+queue.json
+usage.json
+settings.json
+browser-queue/status.json

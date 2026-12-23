@@ -1,0 +1,5 @@
+{
+  "_help": "Self-update settings. Leave manifest_url empty to turn updates off. See README.txt, PUBLISHING UPDATES.",
+  "manifest_url": "",
+  "public_key": {}
+}
